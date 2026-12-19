@@ -1,7 +1,8 @@
 # Enterprise-Multi-Area-OSPF
 # Multi-Area Enterprise Network Infrastructure & NOC Operations Lab (EVE-NG)
 
-![Topology Diagram](./topology.png)
+<img width="1852" height="942" alt="Screenshot 2026-12-19 160847" src="https://github.com/user-attachments/assets/4ae9af2a-0627-419d-a3da-9edb38a2288f" />
+
 
 ## Overview
 An end-to-end, fault-tolerant enterprise network simulation designed and implemented in **EVE-NG** using Cisco IOS/IOL routers, Layer 2/Layer 3 switches, and Linux infrastructure servers. The topology integrates **Multi-Area OSPF** (implementing all special area types), **EIGRP**, **eBGP**, **Layer 2 high availability/security**, and a complete **Network Operations Center (NOC)** stack featuring **Zabbix 6.4 (SNMPv3)**, centralized **Syslog**, **NTP**, and automated **TFTP/FTP configuration backups**.
