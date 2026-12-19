@@ -1,4 +1,3 @@
-# Enterprise-Multi-Area-OSPF
 # Multi-Area Enterprise Network Infrastructure & NOC Operations Lab (EVE-NG)
 
 <img width="1852" height="942" alt="Screenshot 2026-12-19 160847" src="https://github.com/user-attachments/assets/4ae9af2a-0627-419d-a3da-9edb38a2288f" />
